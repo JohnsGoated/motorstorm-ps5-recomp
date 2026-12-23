@@ -1,0 +1,11 @@
+# made by build.sh and setup.py: the game's data and its translated program
+/work/
+/PPSA98137/
+__pycache__/
+*.iso
+*.elf
+*.BIN
+*.bin
+*.pic
+*.self
+*.zip

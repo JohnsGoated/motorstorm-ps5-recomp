@@ -1,0 +1,25 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "MotorStorm",
+  "wikidata": "Q766090",
+  "system": "PS3",
+  "type": "recomp",
+  "status": "released",
+  "targets": [
+    "PS5"
+  ],
+  "toolchain": "ps3recomp",
+  "approach": "PowerPC and SPU code translated to C and C++ ahead of time and compiled for the PS5",
+  "original": {
+    "region": "USA",
+    "revision": "01.00",
+    "serial": "BCUS98137"
+  },
+  "maintainers": [
+    {
+      "name": "JohnsGoated",
+      "link": "https://github.com/JohnsGoated"
+    }
+  ],
+  "notes": "Needs a jailbroken PS5. Menus, videos, sound, saving and races work. Tested on one PS5 with a few of the tracks and vehicles. Online play doesn't work."
+}
